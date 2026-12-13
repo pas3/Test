@@ -16,14 +16,12 @@ body {
   color: var(--text);
   font-family: Tahoma, Arial, sans-serif;
   background-color: #03111d;
- 
-  background-image: url("img.jpg");
+   background-image: url("img.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
-
 .fw-badge {
   display: none;
   width: fit-content;
@@ -64,7 +62,6 @@ hr {
   background: linear-gradient(90deg, transparent, rgba(53,234,255,.85), transparent);
   box-shadow: 0 0 8px rgba(53,234,255,.45);
 }
-
 #msgs.msg-progress {
   color: #f4fdff !important;
 }
@@ -80,7 +77,6 @@ hr {
   box-shadow: 0 10px 34px rgba(0,0,0,.35), 0 0 24px rgba(255, 89, 104, .18);
   text-shadow: 0 1px 3px #000, 0 0 10px rgba(255, 89, 104, .2);
 }
-
 #msgs {
   width: min(900px, 94%);
   margin: 70px auto 0 !important;
@@ -100,7 +96,6 @@ hr {
   body > h1:first-of-type { padding: 10px 12px; }
   #msgs { margin-top: 42px !important; padding: 18px 12px; }
 }
-
 .footer {
   position: fixed;
   left: 50%;
@@ -128,33 +123,25 @@ hr {
 @media (max-width: 600px) {
   .footer { padding: 10px 12px; font-size: 14px; }
 }
-
-
-
 #msgs bdi {
   direction: ltr;
   unicode-bidi: isolate;
   display: inline-block;
   font-variant-numeric: tabular-nums;
 }
-
 #supportedFirmware .fw-title {
     color: #ffffff !important;
     font-weight: bold;
 }
-
 #supportedFirmware .fw-list {
     color: #55DFFF !important;
     font-weight: bold;
 }
-
-
 :root {
   --frame-navy: rgba(2, 12, 34, .78);
   --frame-edge: rgba(98, 203, 255, .50);
   --frame-glow: rgba(32, 147, 255, .13);
 }
-
 .fw-badge {
   background: var(--frame-navy);
   border: 1px solid var(--frame-edge);
@@ -163,7 +150,6 @@ hr {
               0 0 22px var(--frame-glow),
               inset 0 1px rgba(255, 255, 255, .08);
 }
-
 body > h1:first-of-type:not(#msgs) {
   width: fit-content;
   max-width: 94%;
@@ -176,8 +162,6 @@ body > h1:first-of-type:not(#msgs) {
   box-shadow: 0 8px 24px rgba(0, 0, 0, .24),
               inset 0 1px rgba(255, 255, 255, .07);
 }
-
-
 #supportedFirmware {
   display: block;
   width: fit-content;
@@ -206,8 +190,6 @@ body > h1:first-of-type:not(#msgs) {
   font-weight: 700;
   line-height: 1.8;
 }
-
-
 #msgs {
   background: rgba(1, 8, 25, .84);
   border: 1px solid var(--frame-edge);
@@ -234,8 +216,6 @@ body > h1:first-of-type:not(#msgs) {
               0 0 25px rgba(255, 82, 104, .17),
               inset 0 1px rgba(255, 255, 255, .08);
 }
-
-
 body > h1:last-of-type:not(#msgs) {
   width: min(1080px, 94%);
   margin-left: auto;
@@ -248,17 +228,12 @@ body > h1:last-of-type:not(#msgs) {
               inset 0 1px rgba(255, 255, 255, .06);
   overflow-wrap: anywhere;
 }
-
 @media (max-width: 600px) {
   #supportedFirmware { padding: 10px 13px; }
   body > h1:first-of-type:not(#msgs) { padding: 9px 15px; }
   #msgs { border-radius: 19px; }
   body > h1:last-of-type:not(#msgs) { padding: 9px 12px; }
 }
-
-
-
-/* إظهار قائمة الإصدارات المدعومة على أكثر من سطر عند الحاجة. */
 #supportedFirmware {
   white-space: normal;
   overflow-wrap: anywhere;
