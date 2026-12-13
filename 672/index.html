@@ -22,8 +22,6 @@ window.setStatusMessage = function(message, status) {
         el.classList.add('msg-' + status);
     }
 };
-// Experimental startup gate: load the unchanged exploit bootstrap only after
-// AppCache has completed its first install, or on later visits to an existing cache.
 window.cacheJustInstalled672 = false;
 window.exploit672Initialized = false;
 window.exploit672InitStarted = false;
@@ -101,8 +99,6 @@ window.handle672PageLoad = function() {
         }
     };
     appCache.onerror = function() {
-        // لا تمسح علامة الكاش إذا كان قد اكتمل تثبيته سابقاً.
-        // قد يفشل التحقق من وجود تحديث جديد عند فتح الصفحة دون اتصال.
         if (localStorage.cached672 === 'yes') {
             // الكاش محفوظ؛ لا تعرض رسالة الكاش فوق حالة تحميل GoldHEN.
             return;
@@ -112,7 +108,6 @@ window.handle672PageLoad = function() {
 })();
 <!-- Experimental: exploit bootstrap is loaded after AppCache readiness. -->
 </script>
-
 <hr>
 <br>
 <h1 id="msgs" class="msg-progress" aria-live="polite">جارٍ تحميل GoldHEN... يُرجى الانتظار</h1>
@@ -127,7 +122,6 @@ if (passCounter) passCounter.textContent = localStorage.passcount;
 if (localStorage.failcount == null) localStorage.failcount = 0;
 var failCounter = document.getElementById('failCounter');
 if (failCounter) failCounter.textContent = localStorage.failcount;
-
 function load_goldhen() {
     window.goldhenLoadStarted = true;
     window.goldhenStatusFinal = false;
