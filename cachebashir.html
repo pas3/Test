@@ -34,9 +34,6 @@ function hasPreviouslyInstalledCache(appCache) {
     try {
         if (localStorage.getItem("bashirCacheReady") === "yes") return true;
     } catch (e) {}
-
-    // IDLE (1) and UPDATEREADY (4) mean a usable cache already exists.
-    // UNCACHED (0) must remain a real installation failure on first install.
     try {
         return !!appCache && (appCache.status === 1 || appCache.status === 4);
     } catch (e) {
