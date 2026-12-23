@@ -1,0 +1,20 @@
+CACHE MANIFEST
+# Bashir Electronic - isolated PS4 14.04 route added - 2026-12-23
+
+CACHE:
+bashir.css
+bashir.svg
+bashir.bin
+index.html
+basher.html
+bashir.html
+bashir/kernel.js
+bashir/main.js
+bashir/misc.js
+bashir/userland.js
+bashir/worker.js
+bashir/ps4/afterglow.js
+bashir/ps4/impl.js
+
+NETWORK:
+*
